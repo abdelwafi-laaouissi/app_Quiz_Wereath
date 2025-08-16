@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1028282277761",
+    "project_id": "appopenweathermap",
+    "storage_bucket": "appopenweathermap.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1028282277761:android:b4dcd314fda69080189280",
+        "android_client_info": {
+          "package_name": "ma.enset"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3kQhg65sZOVqgDI0Lj5ao9-tHwvYVd6g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
